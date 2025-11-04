@@ -1,0 +1,187 @@
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #ffffff; 
+  color: #4756F2; 
+  font-family: 'Poppins';
+  line-height: 1.6;
+}
+
+
+.wrapper {
+  margin: 0 auto;
+  max-width: 1280px;
+  padding: 0;
+}
+
+
+header {
+  background-color: #4756F2;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 64px;
+  width: 1280px;
+  max-width: 100%;
+  padding: 0 2em;
+}
+
+header img {
+  width: 50px;
+  filter: brightness(0) invert(1);
+}
+
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 2em;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #d0e4ff;
+}
+
+
+.open-menu,
+.close-menu {
+  display: none;
+}
+
+
+.profil-photo {
+  display: block;
+  margin: 3em auto 2em auto;
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #4756F2;
+}
+
+
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 1em 2em;
+}
+
+.social-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2em;
+  margin-top: 2em;
+}
+.social-links a img {
+  width: 35px;
+  height: 35px;
+  filter: invert(36%) sepia(100%) saturate(4000%) hue-rotate(200deg) brightness(95%) contrast(90%); 
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+
+.name {
+  font-size: 2em;
+  color: #4756F2;
+  margin-bottom: 0.3em;
+}
+
+h2 {
+  font-weight: 500;
+  color: #4756F2;
+  margin: 0.2em 0;
+}
+
+
+.text {
+  font-size: 1.1em;
+  color: #4756F2;
+  max-width: 700px;
+  margin-top: 1.5em;
+  text-align: center;
+}
+
+
+@media (max-width: 992px) {
+  header {
+    padding: 0 1.5em;
+  }
+
+  .profil-photo {
+    width: 200px;
+    height: 200px;
+  }
+
+  .text {
+    font-size: 1em;
+    padding: 0 1em;
+  }
+}
+
+@media (max-width: 600px) {
+  header {
+    height: 64px;
+    width: 100%;
+    padding: 0 1em;
+  }
+
+  nav ul {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    height: 100vh;
+    width: 40%;
+    background-color: #4756F2;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2em;
+    transition: right 0.3s ease;
+  }
+
+  nav ul.show {
+    right: 0;
+  }
+
+  .open-menu,
+  .close-menu {
+    display: block;
+    cursor: pointer;
+  }
+
+  .open-menu img,
+  .close-menu img {
+    width: 28px;
+    filter: brightness(0) invert(1);
+  }
+
+  .profil-photo {
+    width: 160px;
+    height: 160px;
+  }
+
+  .name {
+    font-size: 1.6em;
+  }
+
+  .text {
+    padding: 0 1em;
+  }
+}
+

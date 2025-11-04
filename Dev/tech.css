@@ -1,0 +1,16 @@
+body{
+    background-color: blueviolet;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+}
+.header-left{
+    display: flex;
+}
+.menu-open img,
+.close-menu img {
+    width: 18px;
+    cursor: pointer;
+}

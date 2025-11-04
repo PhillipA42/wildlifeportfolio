@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Coffee</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="Dev\main.css">
+</head>
+<body>
+    <div class="wrapper">
+        
+
+    <!--Header section--> 
+    <header>
+        <div class="header-left">
+        <h1>MellowCup</h1>
+        <div class="divider hide-mobile"></div>
+        <a href="#" class="home hide-moble">Home</a>
+        </div>
+
+        <nav>
+            <a href="#" class="menu-open hide-desktop">
+                <img src="Assets\Svgimages\hamburger-menu.svg" alt="open menu">
+            </a>
+            <ul>
+                <li class="hide-desktop">
+                    <a href="#" class="menu-close">
+                        <img src="Assets\Svgimages\ex.svg" alt="close menu">
+                    </a>
+                </li>
+                <li><a href="#">Our Coffee</a></li>
+                <li><a href="#">Shop</a></li> 
+                <li><a href="#">Contact</a></li>
+                <li><a href="#">FAQs</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!--Hero Section -->
+    <main>
+        <h2>Start Your Day with Bliss in every sip</h2>
+        <p class="subhead">
+        Hand-roasted coffee crafted 
+        from the finest beans in the hills of kenya. 
+        Your satisfaction, Our Priority.</p>
+        <a href="#" class="primary-cta">Shop Now</a>
+        
+    </main>
+
+    <div class="coffee-container">
+        <div class="coffee">
+            <img src="Dev\white cup-Photoroom.png" alt="coffee illustration">
+        </div>
+    </div>
+    </div>
+
+    <script>
+        const menu = document.querySelector('nav ul');
+        const menuBtn = document.querySelector('.menu-open');
+        const closeBtn = document.querySelector('.menu-close');
+
+        menuBtn.addEventListener('click', ()=>{
+            menu.classList.add('open')
+        })
+
+        closeBtn.addEventListener('click', ()=>{
+            menu.classList.remove('open')
+        })
+    </script>
+
+
+</body>
+</html>
